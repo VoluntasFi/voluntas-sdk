@@ -1,0 +1,47 @@
+{
+  "name": "@voluntasfi/sdk",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript SDK, exact BigInt escrow fee math, AMM vs OTC slippage comparator, Elysium RPC $VLNT standing inspector, and OpenAPI 3.1 client for Voluntas on Elysium Mainnet (99901).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "openapi",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/sdk.test.mjs"
+  },
+  "keywords": [
+    "voluntas",
+    "vlnt",
+    "otc",
+    "rfq",
+    "escrow",
+    "elysium",
+    "hyperevm",
+    "ai-agents",
+    "openapi",
+    "typescript"
+  ],
+  "homepage": "https://voluntas.trade/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VoluntasFi/voluntas-sdk.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
